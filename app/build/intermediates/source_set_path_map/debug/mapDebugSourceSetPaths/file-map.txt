@@ -1,0 +1,56 @@
+com.tierra.tierramusicapp-navigation-runtime-ktx-2.7.7-0 C:\Users\Usuario\.gradle\caches\transforms-4\069a79cbbd8fa62821b0e48d3a4259f8\transformed\navigation-runtime-ktx-2.7.7\res
+com.tierra.tierramusicapp-ui-tooling-release-1 C:\Users\Usuario\.gradle\caches\transforms-4\0c75cb1dda23433faa16037bca9a3130\transformed\ui-tooling-release\res
+com.tierra.tierramusicapp-core-runtime-2.2.0-2 C:\Users\Usuario\.gradle\caches\transforms-4\1320f5072880a3008f3d95e3ed524d40\transformed\core-runtime-2.2.0\res
+com.tierra.tierramusicapp-activity-1.9.0-3 C:\Users\Usuario\.gradle\caches\transforms-4\20db4fc8ba9d925f3da90dddc6ddf0c2\transformed\activity-1.9.0\res
+com.tierra.tierramusicapp-savedstate-ktx-1.2.1-4 C:\Users\Usuario\.gradle\caches\transforms-4\235e9e3ccf9f8adaf29afe7f97f5cd53\transformed\savedstate-ktx-1.2.1\res
+com.tierra.tierramusicapp-ui-test-manifest-1.6.7-5 C:\Users\Usuario\.gradle\caches\transforms-4\23b1e7b41d370770ff4ecd1852627916\transformed\ui-test-manifest-1.6.7\res
+com.tierra.tierramusicapp-navigation-runtime-2.7.7-6 C:\Users\Usuario\.gradle\caches\transforms-4\27419041c978b8a37ccffee35ec3063b\transformed\navigation-runtime-2.7.7\res
+com.tierra.tierramusicapp-runtime-saveable-release-7 C:\Users\Usuario\.gradle\caches\transforms-4\30afc1d6d395fac952ed13d39d3440d1\transformed\runtime-saveable-release\res
+com.tierra.tierramusicapp-animation-core-release-8 C:\Users\Usuario\.gradle\caches\transforms-4\323ac816392da66fd8a95f56cdc5cfe9\transformed\animation-core-release\res
+com.tierra.tierramusicapp-core-ktx-1.13.1-9 C:\Users\Usuario\.gradle\caches\transforms-4\33ba21c0bd77fea17ca66f03c2e1f0e6\transformed\core-ktx-1.13.1\res
+com.tierra.tierramusicapp-ui-graphics-release-10 C:\Users\Usuario\.gradle\caches\transforms-4\379218391563b8fa91a7184feffbe56c\transformed\ui-graphics-release\res
+com.tierra.tierramusicapp-coil-base-2.6.0-11 C:\Users\Usuario\.gradle\caches\transforms-4\39953b85821781e36dab185703efcad4\transformed\coil-base-2.6.0\res
+com.tierra.tierramusicapp-ui-tooling-preview-release-12 C:\Users\Usuario\.gradle\caches\transforms-4\3ce50cd273b8a481d777fe23d8478536\transformed\ui-tooling-preview-release\res
+com.tierra.tierramusicapp-activity-ktx-1.9.0-13 C:\Users\Usuario\.gradle\caches\transforms-4\3fc3093aa9d29d5f0c979609dbc5f73e\transformed\activity-ktx-1.9.0\res
+com.tierra.tierramusicapp-emoji2-1.3.0-14 C:\Users\Usuario\.gradle\caches\transforms-4\438398df7540ab4b8fff213394aff3fd\transformed\emoji2-1.3.0\res
+com.tierra.tierramusicapp-lifecycle-viewmodel-savedstate-2.8.2-15 C:\Users\Usuario\.gradle\caches\transforms-4\455fb682dee7b94b65fe5535a68a7024\transformed\lifecycle-viewmodel-savedstate-2.8.2\res
+com.tierra.tierramusicapp-navigation-compose-2.7.7-16 C:\Users\Usuario\.gradle\caches\transforms-4\4bb92431e66d7bfd9b41830c114b5c09\transformed\navigation-compose-2.7.7\res
+com.tierra.tierramusicapp-ui-tooling-data-release-17 C:\Users\Usuario\.gradle\caches\transforms-4\5fc10cb0cf5713986fb06c360169bac2\transformed\ui-tooling-data-release\res
+com.tierra.tierramusicapp-runtime-release-18 C:\Users\Usuario\.gradle\caches\transforms-4\61c5bfa05d6cbc064146f53c797342d7\transformed\runtime-release\res
+com.tierra.tierramusicapp-navigation-common-2.7.7-19 C:\Users\Usuario\.gradle\caches\transforms-4\6454641edf68f7d841c3dd96f312d6b8\transformed\navigation-common-2.7.7\res
+com.tierra.tierramusicapp-foundation-release-20 C:\Users\Usuario\.gradle\caches\transforms-4\6a51190bf5062e12788fd1551fb08f7f\transformed\foundation-release\res
+com.tierra.tierramusicapp-lifecycle-viewmodel-ktx-2.8.2-21 C:\Users\Usuario\.gradle\caches\transforms-4\76be53abedb409124bc372af649d2fa2\transformed\lifecycle-viewmodel-ktx-2.8.2\res
+com.tierra.tierramusicapp-ui-unit-release-22 C:\Users\Usuario\.gradle\caches\transforms-4\7ac2364cccf1239d50954f0ebfb09b7d\transformed\ui-unit-release\res
+com.tierra.tierramusicapp-ui-util-release-23 C:\Users\Usuario\.gradle\caches\transforms-4\7b8d8334a189d258b8a34abdd500b9f3\transformed\ui-util-release\res
+com.tierra.tierramusicapp-appcompat-resources-1.6.1-24 C:\Users\Usuario\.gradle\caches\transforms-4\8082edc7c588c0ea02750c7508bf0ef5\transformed\appcompat-resources-1.6.1\res
+com.tierra.tierramusicapp-savedstate-1.2.1-25 C:\Users\Usuario\.gradle\caches\transforms-4\81f596f1110f48025efdff78a11025f1\transformed\savedstate-1.2.1\res
+com.tierra.tierramusicapp-lifecycle-viewmodel-release-26 C:\Users\Usuario\.gradle\caches\transforms-4\86cdb4a96d4f489801a1d9111b5dd6fb\transformed\lifecycle-viewmodel-release\res
+com.tierra.tierramusicapp-ui-release-27 C:\Users\Usuario\.gradle\caches\transforms-4\99de3aa5a901ce4244f7fdd84c4154a4\transformed\ui-release\res
+com.tierra.tierramusicapp-animation-release-28 C:\Users\Usuario\.gradle\caches\transforms-4\9e0d9e3d3500f9e4c2cae97158ae90d4\transformed\animation-release\res
+com.tierra.tierramusicapp-annotation-experimental-1.4.0-29 C:\Users\Usuario\.gradle\caches\transforms-4\a68c1a6e3b5ede233a004d898e6946b2\transformed\annotation-experimental-1.4.0\res
+com.tierra.tierramusicapp-lifecycle-runtime-ktx-release-30 C:\Users\Usuario\.gradle\caches\transforms-4\afa0c99527bd71af3c614a062b5336fe\transformed\lifecycle-runtime-ktx-release\res
+com.tierra.tierramusicapp-material-icons-core-release-31 C:\Users\Usuario\.gradle\caches\transforms-4\b3063f5d4cc81196bd0fdddd0a4c5f08\transformed\material-icons-core-release\res
+com.tierra.tierramusicapp-ui-text-release-32 C:\Users\Usuario\.gradle\caches\transforms-4\b31e4b8499a71a9e739e45e3e6f4dec1\transformed\ui-text-release\res
+com.tierra.tierramusicapp-lifecycle-process-2.8.2-33 C:\Users\Usuario\.gradle\caches\transforms-4\b345fd991592d248fcaeca6c2f8ba5ca\transformed\lifecycle-process-2.8.2\res
+com.tierra.tierramusicapp-ui-geometry-release-34 C:\Users\Usuario\.gradle\caches\transforms-4\b3da303878b4ea02e0abeb1232c40d60\transformed\ui-geometry-release\res
+com.tierra.tierramusicapp-material-release-35 C:\Users\Usuario\.gradle\caches\transforms-4\b586e5f28f0858c6333fe3cd350d47ae\transformed\material-release\res
+com.tierra.tierramusicapp-lifecycle-livedata-core-2.8.2-36 C:\Users\Usuario\.gradle\caches\transforms-4\be32c227a002bf705e4e685465a5db35\transformed\lifecycle-livedata-core-2.8.2\res
+com.tierra.tierramusicapp-lifecycle-runtime-compose-release-37 C:\Users\Usuario\.gradle\caches\transforms-4\c82ec9075c1c6f0948394c0a1e4e6517\transformed\lifecycle-runtime-compose-release\res
+com.tierra.tierramusicapp-core-1.13.1-38 C:\Users\Usuario\.gradle\caches\transforms-4\cb90351fcd0ae70e194df22901837416\transformed\core-1.13.1\res
+com.tierra.tierramusicapp-startup-runtime-1.1.1-39 C:\Users\Usuario\.gradle\caches\transforms-4\d0121d2f67806a2c49d734b804567a89\transformed\startup-runtime-1.1.1\res
+com.tierra.tierramusicapp-lifecycle-viewmodel-compose-release-40 C:\Users\Usuario\.gradle\caches\transforms-4\d300334dfb65cfa1f57f37ee8fd162b9\transformed\lifecycle-viewmodel-compose-release\res
+com.tierra.tierramusicapp-activity-compose-1.9.0-41 C:\Users\Usuario\.gradle\caches\transforms-4\d31ed50c9e57bc0ccf26aa2bc114b142\transformed\activity-compose-1.9.0\res
+com.tierra.tierramusicapp-lifecycle-runtime-release-42 C:\Users\Usuario\.gradle\caches\transforms-4\d4cfccf4ef81ea46e620c484948e241b\transformed\lifecycle-runtime-release\res
+com.tierra.tierramusicapp-customview-poolingcontainer-1.0.0-43 C:\Users\Usuario\.gradle\caches\transforms-4\d8591300ba3ead498edb7630a6805052\transformed\customview-poolingcontainer-1.0.0\res
+com.tierra.tierramusicapp-material3-release-44 C:\Users\Usuario\.gradle\caches\transforms-4\de62354c112a4d8b8011ca001de2ddd0\transformed\material3-release\res
+com.tierra.tierramusicapp-navigation-common-ktx-2.7.7-45 C:\Users\Usuario\.gradle\caches\transforms-4\e281d929dcb14b7c1db11b183941da9c\transformed\navigation-common-ktx-2.7.7\res
+com.tierra.tierramusicapp-material-ripple-release-46 C:\Users\Usuario\.gradle\caches\transforms-4\e6abe90c8338c44cde94b88431f3a244\transformed\material-ripple-release\res
+com.tierra.tierramusicapp-material-icons-extended-release-47 C:\Users\Usuario\.gradle\caches\transforms-4\f5546d9dbc7db8c5c1bdeba53c42903a\transformed\material-icons-extended-release\res
+com.tierra.tierramusicapp-foundation-layout-release-48 C:\Users\Usuario\.gradle\caches\transforms-4\fc0894552afdceb2c99a2653c792489f\transformed\foundation-layout-release\res
+com.tierra.tierramusicapp-profileinstaller-1.3.1-49 C:\Users\Usuario\.gradle\caches\transforms-4\ff1561f371bc29c289260c18db6d38f2\transformed\profileinstaller-1.3.1\res
+com.tierra.tierramusicapp-resValues-50 C:\Users\Usuario\Downloads\app hot\app\build\generated\res\resValues\debug
+com.tierra.tierramusicapp-packageDebugResources-51 C:\Users\Usuario\Downloads\app hot\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.tierra.tierramusicapp-packageDebugResources-52 C:\Users\Usuario\Downloads\app hot\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.tierra.tierramusicapp-debug-53 C:\Users\Usuario\Downloads\app hot\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.tierra.tierramusicapp-debug-54 C:\Users\Usuario\Downloads\app hot\app\src\debug\res
+com.tierra.tierramusicapp-main-55 C:\Users\Usuario\Downloads\app hot\app\src\main\res
